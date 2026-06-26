@@ -1,0 +1,96 @@
+CSV text has been written to file : SignalBench.csv
+
+Library Component Count : 89
+
+Name                Description
+----------------------------------------------------------------------------------------------------
+
++3.3V               
+08055D105KAT2A      1uF CAP; SMT (0805); 1UF; 10%; 50V; X5R; CERAMIC;
+1N4148W             
+1N4448W             
+522712079           Easy-On FFC/FPC Connector, 1.00mm Pitch, Slider Series, Right-Angle, Bottom Contact, 3.00mm Height, 20 Circuits, Tin-Bismuth Plating
+61201621721         WR-BHD Male Box Header, THT Right Angle, pitch 2.54mm, 2 row, 16 pin
+74AUC2G125          
+74xGxx_74AUC2G125   
+93LCxxBxxOT-Memory_EEPROM
+AP2112K-1.2         
+AP2112K-1.8         
+AP2112K-2.5         
+AP2112K-2.6         
+AP2112K-3.3         
+AP2127K-1.0         
+AP2127K-1.2         
+AP2127K-1.5         
+AP2127K-1.8         
+AP2127K-2.5         
+AP2127K-2.8         
+AP2127K-3.0         
+AP2127K-3.3         
+AP2127K-4.2         
+AP2127K-4.75        
+AP2204K-1.8         
+AP2204K-2.5         
+AP2204K-2.8         
+AP2204K-3.0         
+AP2204K-3.3         
+AP2204K-5.0         
+ASDMB-xxxMHz-Oscillator
+B2B-XH-A_(LF)(SN)   Connector Header Through Hole 2 position 0.098 (2.50mm)
+BAV16W              
+BQ24232HRGTR        USB-Friendly Lithium Based battery charger With power-Path For 4.35V Batteries 16-VQFN -40 to 85
+BQ27441DRZR-G1A     System-side Impedance Track™ battery fuel (gas) gauge 12-SON -40 to 85
+C0603C104K5RACTU    0.1 uF, SMD Comm X7R, Ceramic, , 10%, 50 VDC, X7R, SMD, MLCC, Temperature Stable, Class II, 0603
+CRCW0805100RFKEA    100 ohm resistor
+Connector_Generic_Conn_01x02
+Connector_Generic_Conn_01x24
+Connector_TestPoint 
+Connector_USB_B_Micro
+Device_C            
+Device_C_Small      
+Device_Ferrite_Bead_Small
+Device_LED_ALT      
+Device_LED_ARGB     
+Device_R            
+Device_R_Pack04     
+Device_R_Small      
+Diode_1N4148W       
+ERA6AEB2803V        280k Resistor
+ERJ6CWDR010V        
+ESP32-H2-MINI-1-H2  802.15.4, Bluetooth Bluetooth v5.3, Zigbee® Transceiver Module 2.4GHz Integrated, Trace Surface Mount
+Fiducial-Mechanical 
+GCM188R71E474KA64D  0.47uF Cap
+GMC21X5R106M6R3NT   10uF
+ICE40UP5K-SG48ITR-FPGA_Lattice
+ICE40UP5K-UWG30ITR1KDescription
+Interface_USB_FT232H
+Interface_USB_FT232H_1
+KRL1220E-M-R010-F-T50.010 Ohm Resistor
+LQM21PN2R2NGCD      Inductor with Inductance: 2.2uH Tol. +/-30%, Package: 0805 _2012_
+MAX3232ECDR         3- to 5.5-V dual channel 250kbps RS-232 line driver/receiver with +/-15-kV IEC-ESD protection 16-SOIC 0 to 70
+MLZ1608A2R2WTD25    Description
+MMBT3904LT1G        TRAN; GENERAL PURPOSE TRANSISTOR; NPN; SOT-23; PD-(0.3W); I-(0.2A); V-(40V)
+MMSD4148            
+Mechanical_MountingHole
+RC0603FR-074K7L     4.7k R
+RC0805FR-075K1L     5.1K Resistor
+RG2012P-105-B-T5    1M Resistor
+RG2012P-204-B-T5    200k Resistor
+RMCF0805FT10K0      10k Resistor
+RMCF0805FT10R0      10O Resistor
+RMCF0805JT1K80      1.8k Resistor
+Regulator_Linear_AP2127K-1.2
+Regulator_Linear_AP2127K-3.3
+SN74AUP2G125DCUR    2-ch, 0.8-V to 3.6-V low power buffers with 3-state outputs 8-VSSOP -40 to 85
+TC7MPB9327FK(EL)_TC7MPB9327FK(EL)Dual SPDT Supply Bus Switch
+TCAN330GD           3.3-V CAN Transceivers with CAN FD (Flexible Data Rate) 8-SOIC -40 to 125
+TPS63000DRCR        High efficiency Buck-Boost Converter with 1.8A Current Switches in 3x3 QFN 10-VSON -40 to 125
+USB_B_Mini          
+VLF4012AT-2R2M1R5   2.2 uH
+W25Q32JVSS-Memory_Flash
+max3485csa+T        3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers
+power_+1V2          
+power_+2V5          
+power_+3.3V         
+power_+5VD          
+power_GND           
