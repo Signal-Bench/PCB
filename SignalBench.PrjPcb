@@ -223,14 +223,18 @@ GenerateClassCluster=0
 DocumentUniqueId=JACGOLBJ
 
 [GeneratedDocument1]
-DocumentPath=SignalBench.csv
+DocumentPath=Project Outputs for SignalBench\Design Rule Check - SignalBench.html
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=SignalBench.doc
+DocumentPath=SignalBench.csv
 DItemRevisionGUID=
 
 [GeneratedDocument3]
+DocumentPath=SignalBench.doc
+DItemRevisionGUID=
+
+[GeneratedDocument4]
 DocumentPath=SignalBench.rep
 DItemRevisionGUID=
 
