@@ -26,3 +26,7 @@ Project Outputs*/
 
 # Folder to save each comparison results
 CompareHistory/
+
+### Backups and archives (not design sources)
+*.zip
+SignalBench_backup_*.RUL
